@@ -1,0 +1,25 @@
+{
+  "name": "git-related-devops",
+  "version": "1.0.0",
+  "description": "Order Workflow with AWS Step Functions + Lambda",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest"
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "esbuild": "^0.27.4",
+    "nodemon": "^3.1.14",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.2"
+  },
+  "dependencies": {
+    "@aws-sdk/client-sfn": "^3.0.0",
+    "dotenv": "^16.0.0",
+    "mongoose": "^8.0.0",
+    "zod": "^3.0.0"
+  }
+}
